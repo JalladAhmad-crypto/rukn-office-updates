@@ -1,0 +1,12 @@
+{
+  "version": "0.2.5",
+  "sha256": "d5305f4abb5d72741e38d0eb5bdde73473dcaa6c327d89b3750b0d6fca0c021b",
+  "size": 108971974,
+  "parts": [
+    "RuknOffice-Setup-0.2.5.exe.0",
+    "RuknOffice-Setup-0.2.5.exe.1",
+    "RuknOffice-Setup-0.2.5.exe.2"
+  ],
+  "notes": "النسخة 0.2.5: تصحيح اسم البند إلى (رسوم نموذج معاينة).",
+  "date": "2026-12-03"
+}
